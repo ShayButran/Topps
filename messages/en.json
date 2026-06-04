@@ -1,0 +1,178 @@
+{
+  "nav": {
+    "home": "Home",
+    "pokemon": "Pokémon",
+    "sports": "Sports",
+    "mtg": "MTG",
+    "anime": "Anime",
+    "openCart": "Open cart, {count} items",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "hero": {
+    "badge": "Premium Trading Card Marketplace",
+    "headline": "Collect the",
+    "headlineAccent": "Extraordinary",
+    "description": "Pokémon, Sports, Magic: The Gathering, and Anime cards — all graded, authenticated, and ready to complete your collection.",
+    "shopNow": "Shop Now",
+    "viewFeatured": "View Featured",
+    "explore": "Explore"
+  },
+  "footer": {
+    "tagline": "Premium trading cards marketplace. Pokémon, Sports, Magic: The Gathering and more.",
+    "categories": "Categories",
+    "pokemon": "Pokémon",
+    "sportsCards": "Sports Cards",
+    "magicTheGathering": "Magic: The Gathering",
+    "animeCards": "Anime Cards",
+    "info": "Info",
+    "aboutUs": "About Us",
+    "gradingGuide": "Grading Guide",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "copyright": "© {year} TOPPS Cards. All rights reserved.",
+    "imageRights": "All card images are property of their respective owners."
+  },
+  "cart": {
+    "title": "Your Cart",
+    "empty": "Your cart is empty",
+    "emptyHint": "Add some cards to get started",
+    "browseCards": "Browse Cards",
+    "subtotal": "Subtotal",
+    "checkout": "Checkout",
+    "clearCart": "Clear cart",
+    "close": "Close cart",
+    "decreaseQty": "Decrease quantity",
+    "increaseQty": "Increase quantity",
+    "removeItem": "Remove item",
+    "checkoutSoon": "Checkout coming soon!",
+    "checkoutDescription": "Payment integration will be available shortly.",
+    "addedToCart": "Added to cart!"
+  },
+  "product": {
+    "featured": "Featured",
+    "outOfStock": "Out",
+    "stockLeft": "{n} left",
+    "inStock": "In stock",
+    "addToCart": "Add to Cart",
+    "added": "Added!",
+    "addedToCart": "Added to cart!",
+    "viewCart": "View Cart",
+    "backToShop": "Back to Shop",
+    "aboutCard": "About This Card",
+    "tags": "Tags",
+    "secureCheckout": "Secure Checkout",
+    "authenticated": "Authenticated",
+    "fastShipping": "Fast Shipping",
+    "onlyRemaining": "Only {n} remaining",
+    "inStockCount": "{n} in stock"
+  },
+  "shop": {
+    "allCards": "All Cards",
+    "cards": "Cards",
+    "noCardsFound": "No cards found",
+    "noCardsHint": "Try a different category or check back later",
+    "filterByCategory": "Filter by category",
+    "loadingCard": "Loading card",
+    "available": "{count, plural, one {# card available} other {# cards available}}"
+  },
+  "admin": {
+    "nav": {
+      "products": "Products",
+      "dashboard": "Dashboard",
+      "adminPanel": "Admin Panel",
+      "logout": "Logout"
+    },
+    "login": {
+      "title": "TOPPS Admin",
+      "subtitle": "Sign in to manage your store",
+      "passwordLabel": "Admin Password",
+      "passwordPlaceholder": "Enter admin password",
+      "showPassword": "Show password",
+      "hidePassword": "Hide password",
+      "submit": "Enter Admin Panel",
+      "submitting": "Signing in…",
+      "successMessage": "Welcome back, Admin!",
+      "errorTooMany": "Too many attempts. Please wait 15 minutes.",
+      "errorWrongPassword": "Incorrect password. Try again.",
+      "errorGeneric": "Something went wrong. Please try again."
+    },
+    "products": {
+      "title": "Products",
+      "subtitle": "Manage your card catalog",
+      "total": "Total",
+      "active": "Active",
+      "outOfStock": "Out of Stock",
+      "searchPlaceholder": "Search products…",
+      "addProduct": "Add Product",
+      "noProducts": "No products yet",
+      "noMatch": "No products match your search",
+      "columns": {
+        "product": "Product",
+        "category": "Category",
+        "price": "Price",
+        "stock": "Stock",
+        "status": "Status",
+        "actions": "Actions"
+      },
+      "status": {
+        "active": "Active",
+        "hidden": "Hidden"
+      },
+      "delete": {
+        "title": "Remove Product?",
+        "description": "\"{name}\" will be hidden from the shop. This can be undone by editing the product and setting it to active again.",
+        "confirm": "Remove from Shop",
+        "cancel": "Cancel",
+        "removing": "Removing…",
+        "successMessage": "\"{name}\" removed from shop",
+        "errorMessage": "Failed to delete product"
+      },
+      "edit": "Edit {name}",
+      "deleteLabel": "Delete {name}"
+    },
+    "form": {
+      "createTitle": "Create Product",
+      "editTitle": "Edit Product",
+      "name": "Name",
+      "namePlaceholder": "e.g. Charizard Base Set Holo",
+      "description": "Description",
+      "descriptionPlaceholder": "Describe the card, condition, grading, etc.",
+      "price": "Price (₪)",
+      "pricePlaceholder": "e.g. 850",
+      "stock": "Stock Quantity",
+      "category": "Category",
+      "categoryPlaceholder": "Select a category",
+      "noCategory": "No category",
+      "imageUrls": "Image URLs",
+      "imageUrlsHint": "(one per line)",
+      "imageUrlsPlaceholder": "https://example.com/card-front.jpg",
+      "tags": "Tags",
+      "tagsHint": "(comma-separated)",
+      "tagsPlaceholder": "e.g. holo, rare, graded, vintage",
+      "featured": "Featured",
+      "active": "Active (visible in shop)",
+      "required": "*",
+      "save": "Save Changes",
+      "create": "Create Product",
+      "saving": "Saving…",
+      "cancel": "Cancel",
+      "errors": {
+        "nameRequired": "Name is required",
+        "descriptionRequired": "Description is required",
+        "priceInvalid": "Please enter a valid price",
+        "imageRequired": "At least one image URL is required",
+        "saveFailed": "Something went wrong"
+      },
+      "success": {
+        "created": "Product created!",
+        "updated": "Product updated!"
+      }
+    }
+  },
+  "languageToggle": {
+    "label": "Change language",
+    "he": "עברית",
+    "en": "English"
+  }
+}

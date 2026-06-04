@@ -1,0 +1,178 @@
+{
+  "nav": {
+    "home": "בית",
+    "pokemon": "פוקימון",
+    "sports": "ספורט",
+    "mtg": "MTG",
+    "anime": "אנימה",
+    "openCart": "פתח עגלה, {count} פריטים",
+    "openMenu": "פתח תפריט",
+    "closeMenu": "סגור תפריט"
+  },
+  "hero": {
+    "badge": "שוק קלפי מסחר פרימיום",
+    "headline": "אסוף את",
+    "headlineAccent": "יוצא הדופן",
+    "description": "קלפי פוקימון, ספורט, Magic: The Gathering ואנימה — מדורגים, מאומתים ומוכנים להשלים את האוסף שלך.",
+    "shopNow": "קנה עכשיו",
+    "viewFeatured": "הצג מומלצים",
+    "explore": "גלה"
+  },
+  "footer": {
+    "tagline": "שוק קלפי מסחר פרימיום. פוקימון, ספורט, Magic: The Gathering ועוד.",
+    "categories": "קטגוריות",
+    "pokemon": "פוקימון",
+    "sportsCards": "קלפי ספורט",
+    "magicTheGathering": "Magic: The Gathering",
+    "animeCards": "קלפי אנימה",
+    "info": "מידע",
+    "aboutUs": "אודות",
+    "gradingGuide": "מדריך דירוג",
+    "faq": "שאלות נפוצות",
+    "contact": "צור קשר",
+    "copyright": "© {year} TOPPS Cards. כל הזכויות שמורות.",
+    "imageRights": "כל תמונות הקלפים הן רכוש בעליהן."
+  },
+  "cart": {
+    "title": "העגלה שלך",
+    "empty": "העגלה ריקה",
+    "emptyHint": "הוסף קלפים כדי להתחיל",
+    "browseCards": "עיין בקלפים",
+    "subtotal": "סכום ביניים",
+    "checkout": "לתשלום",
+    "clearCart": "נקה עגלה",
+    "close": "סגור עגלה",
+    "decreaseQty": "הפחת כמות",
+    "increaseQty": "הגדל כמות",
+    "removeItem": "הסר פריט",
+    "checkoutSoon": "תשלום בקרוב!",
+    "checkoutDescription": "אינטגרציית תשלום תהיה זמינה בקרוב.",
+    "addedToCart": "נוסף לעגלה!"
+  },
+  "product": {
+    "featured": "מומלץ",
+    "outOfStock": "אזל",
+    "stockLeft": "נשארו {n}",
+    "inStock": "במלאי",
+    "addToCart": "הוסף לעגלה",
+    "added": "נוסף!",
+    "addedToCart": "נוסף לעגלה!",
+    "viewCart": "הצג עגלה",
+    "backToShop": "חזרה לחנות",
+    "aboutCard": "אודות הקלף",
+    "tags": "תגיות",
+    "secureCheckout": "תשלום מאובטח",
+    "authenticated": "מאומת",
+    "fastShipping": "משלוח מהיר",
+    "onlyRemaining": "רק {n} נשארו",
+    "inStockCount": "{n} במלאי"
+  },
+  "shop": {
+    "allCards": "כל הקלפים",
+    "cards": "קלפים",
+    "noCardsFound": "לא נמצאו קלפים",
+    "noCardsHint": "נסה קטגוריה אחרת או חזור מאוחר יותר",
+    "filterByCategory": "סנן לפי קטגוריה",
+    "loadingCard": "טוען קלף",
+    "available": "{count, plural, one {קלף אחד זמין} other {# קלפים זמינים}}"
+  },
+  "admin": {
+    "nav": {
+      "products": "מוצרים",
+      "dashboard": "לוח בקרה",
+      "adminPanel": "פאנל ניהול",
+      "logout": "התנתק"
+    },
+    "login": {
+      "title": "TOPPS Admin",
+      "subtitle": "התחבר לניהול החנות",
+      "passwordLabel": "סיסמת מנהל",
+      "passwordPlaceholder": "הכנס סיסמת מנהל",
+      "showPassword": "הצג סיסמה",
+      "hidePassword": "הסתר סיסמה",
+      "submit": "כנס לפאנל",
+      "submitting": "מתחבר…",
+      "successMessage": "ברוך שובך, מנהל!",
+      "errorTooMany": "יותר מדי ניסיונות. אנא המתן 15 דקות.",
+      "errorWrongPassword": "סיסמה שגויה. נסה שוב.",
+      "errorGeneric": "משהו השתבש. נסה שוב."
+    },
+    "products": {
+      "title": "מוצרים",
+      "subtitle": "נהל את קטלוג הקלפים שלך",
+      "total": "סה\"כ",
+      "active": "פעיל",
+      "outOfStock": "אזל מהמלאי",
+      "searchPlaceholder": "חפש מוצרים…",
+      "addProduct": "הוסף מוצר",
+      "noProducts": "אין מוצרים עדיין",
+      "noMatch": "אין מוצרים התואמים לחיפוש",
+      "columns": {
+        "product": "מוצר",
+        "category": "קטגוריה",
+        "price": "מחיר",
+        "stock": "מלאי",
+        "status": "סטטוס",
+        "actions": "פעולות"
+      },
+      "status": {
+        "active": "פעיל",
+        "hidden": "מוסתר"
+      },
+      "delete": {
+        "title": "הסר מוצר?",
+        "description": "\"{name}\" יוסתר מהחנות. ניתן לבטל זאת על ידי עריכת המוצר והגדרתו לפעיל.",
+        "confirm": "הסר מהחנות",
+        "cancel": "ביטול",
+        "removing": "מסיר…",
+        "successMessage": "\"{name}\" הוסר מהחנות",
+        "errorMessage": "נכשל בהסרת המוצר"
+      },
+      "edit": "ערוך {name}",
+      "deleteLabel": "מחק {name}"
+    },
+    "form": {
+      "createTitle": "צור מוצר",
+      "editTitle": "ערוך מוצר",
+      "name": "שם",
+      "namePlaceholder": "למשל Charizard Base Set Holo",
+      "description": "תיאור",
+      "descriptionPlaceholder": "תאר את הקלף, מצב, דירוג וכו'.",
+      "price": "מחיר (₪)",
+      "pricePlaceholder": "למשל 850",
+      "stock": "כמות במלאי",
+      "category": "קטגוריה",
+      "categoryPlaceholder": "בחר קטגוריה",
+      "noCategory": "ללא קטגוריה",
+      "imageUrls": "כתובות URL לתמונות",
+      "imageUrlsHint": "(אחת בכל שורה)",
+      "imageUrlsPlaceholder": "https://example.com/card-front.jpg",
+      "tags": "תגיות",
+      "tagsHint": "(מופרדות בפסיק)",
+      "tagsPlaceholder": "למשל holo, rare, graded, vintage",
+      "featured": "מומלץ",
+      "active": "פעיל (גלוי בחנות)",
+      "required": "*",
+      "save": "שמור שינויים",
+      "create": "צור מוצר",
+      "saving": "שומר…",
+      "cancel": "ביטול",
+      "errors": {
+        "nameRequired": "שם נדרש",
+        "descriptionRequired": "תיאור נדרש",
+        "priceInvalid": "נא להזין מחיר תקין",
+        "imageRequired": "נדרשת לפחות כתובת URL אחת לתמונה",
+        "saveFailed": "משהו השתבש"
+      },
+      "success": {
+        "created": "מוצר נוצר!",
+        "updated": "מוצר עודכן!"
+      }
+    }
+  },
+  "languageToggle": {
+    "label": "שנה שפה",
+    "he": "עברית",
+    "en": "English"
+  }
+}
